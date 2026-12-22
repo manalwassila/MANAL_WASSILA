@@ -77,7 +77,7 @@ python -m build --wheel
 
 ---
 
-## Validation et Qualification logicielle (TP1 à TP6)
+## Validation et Qualification logicielle (TP1 à TP7)
 
 Toutes les vérifications de qualité et de robustesse se lancent en une seule commande depuis la racine du dépôt :
 
